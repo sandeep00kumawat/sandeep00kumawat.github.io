@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandeep Kumawat</title>
+<meta name="claude:search" content="Personal portfolio website of a network automation engineer. Visitors read about skills, certifications, work history and education, and find credential verification, email and LinkedIn links. Sky blue poster style with an illustrated network switch and patch cables. Also: resume site, CV page, developer portfolio.">
+<meta name="description" content="Sandeep Kumawat, Network Automation Engineer: skills, certifications, experience and contact details.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#eaf3fb);--soft:light-dark(#47586c,#a9bccf);--line:light-dark(#cfdae4,#2b4059);--sky:light-dark(#4fb3e8,#124a70);--track:light-dark(#e6f3fb,#14283d);--study:light-dark(#4fb3e8,#3c8fc0);--tag:light-dark(#fff,#0b1726);--or:#ff7a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.sky{background:var(--sky)}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.4vw,52px)}h2{font-size:clamp(30px,3.6vw,40px);margin-bottom:28px}h3{font-size:22px}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:clamp(12px,3vw,36px)}
+nav a{padding:10px 0;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+header.band{padding-top:12px;padding-bottom:clamp(28px,4vw,56px)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,64px);align-items:center}
+.role{font:500 clamp(21px,2.4vw,26px)/1.25 Outfit,sans-serif;margin:10px 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:6px;border:2px solid var(--ink);background:none;color:inherit;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:#10223a;border-color:#10223a;color:#fff}.btn:hover{text-decoration:underline}
+svg{display:block;width:100%;height:auto}svg text{font:600 26px Outfit,sans-serif;fill:var(--ink);text-anchor:middle}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 64px}.two h2{margin:0}
+.two p+p{margin-top:16px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:clamp(36px,5vw,60px)}
+.skills>div{border-top:2px solid var(--ink);padding-top:14px}ul{list-style:none;margin:10px 0 0;padding:0}li{padding:3px 0;color:var(--soft)}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
+.certs>div{border-top:2px solid var(--ink);padding:20px 0 26px}.certs h3{font-size:clamp(22px,2.6vw,30px)}.certs p{margin-top:6px}
+.ver{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-weight:600}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 40px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.row p{color:var(--soft);font-size:16px}.bar{height:28px;background:var(--track);border-radius:4px;position:relative}
+.bar i{position:absolute;inset-block:0;border-radius:4px;background:var(--study)}.bar .work{background:var(--ink)}.bar .now{background:var(--or)}
+.years{display:flex;font-size:14px;color:var(--soft)}.years span{flex:1}.axis{border:0;padding:0 0 8px}
+footer{font-size:clamp(20px,2.6vw,26px)}footer h2{margin-bottom:14px}footer .mail{font:500 clamp(20px,3.4vw,36px)/1.3 Outfit,sans-serif;overflow-wrap:anywhere}footer small{display:block;font-size:15px;margin-top:44px}
+@media(max-width:860px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.hero,.row{grid-template-columns:minmax(0,1fr)}.axis>div:first-child{display:none}.hero svg{max-width:520px}}
+@media(max-width:480px){.certs{grid-template-columns:minmax(0,1fr)}nav{gap:0;justify-content:space-between}nav a{font-size:15px}.skills{gap:28px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band sky"><div class="in">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#certifications">Certifications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Sandeep Kumawat</h1><p class="role">Network Automation Engineer</p>
+<p>I automate VLAN, interface, OSPF and BGP configuration on Cisco devices, so network teams spend less time on manual work.</p>
+<div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="https://www.linkedin.com/in/sandeepkumawat-automation/">LinkedIn profile</a></div></div>
+<svg id="net" viewBox="0 0 640 540" role="img" aria-label="Illustration: cables from Python, Ansible, pyATS and REST APIs plug into a network switch, which connects to VLANs, interfaces, OSPF and BGP"></svg>
+</div></div></header>
+<main>
+<section class="band" id="about"><div class="in"><div class="two"><h2>Networks and code, in the same pair of hands</h2><div>
+<p>I have 3+ years of experience across network automation and web development, including hands-on work in a live customer network. I care about reducing manual work, improving network reliability and building automation that teams can depend on.</p>
+<p>My web development background includes secure application access with Cloudflare Tunnel and server management with aaPanel.</p></div></div>
+<div class="skills">
+<div><h3>Automation</h3><ul><li>Python</li><li>Ansible</li><li>pyATS</li><li>Netmiko</li><li>REST APIs</li></ul></div>
+<div><h3>Cisco platforms</h3><ul><li>Catalyst Center</li><li>Meraki</li><li>Nexus Dashboard</li><li>NSO (lab experience)</li></ul></div>
+<div><h3>Cloud and DevOps</h3><ul><li>AWS</li><li>Azure</li><li>Docker</li><li>CI/CD</li><li>Splunk</li></ul></div>
+<div><h3>Web</h3><ul><li>Flask</li><li>Cloudflare Tunnel</li><li>aaPanel</li></ul></div></div></div></section>
+<section class="band sky" id="certifications"><div class="in"><h2>Certified in Cisco automation and AWS DevOps</h2><div class="certs">
+<div><h3>AWS Certified DevOps Engineer – Professional</h3><p>Amazon Web Services</p><a class="ver" href="https://www.credly.com/badges/c83f795f-0370-4f57-8756-46879fc06844/public_url" aria-label="Verify credential: AWS Certified DevOps Engineer – Professional">Verify credential</a></div>
+<div><h3>Cisco Certified Specialist – Automation Core</h3><p>Cisco</p><a class="ver" href="https://cp.certmetrics.com/cisco/en/public/verify/credential/BXC5BRLDKQ308QSJ" aria-label="Verify credential: Cisco Certified Specialist – Automation Core">Verify credential</a></div>
+<div><h3>CCNA Automation</h3><p>Cisco</p><a class="ver" href="https://cp.certmetrics.com/cisco/en/public/verify/credential/c0ee9ef0d02742ae9e041b57df34c92e" aria-label="Verify credential: CCNA Automation">Verify credential</a></div>
+<div><h3>CCT Field Technician</h3><p>Cisco</p><a class="ver" href="https://www.credly.com/badges/04fb6cfe-8b42-4ee0-b93c-912de1ae32db" aria-label="Verify credential: CCT Field Technician">Verify credential</a></div></div><a class="btn main" href="https://www.credly.com/users/sandeep-shankarlal-kumawat/badges/credly">View all badges on Credly</a></div></section>
+<section class="band" id="experience"><div class="in"><h2>From web developer to automation engineer</h2><div id="time"></div></div></section>
+</main>
+<footer class="band sky" id="contact"><div class="in"><h2>Get in touch</h2>
+<a class="mail" href="mailto:sandeep98212003@gmail.com">sandeep98212003@gmail.com</a>
+<div class="btns"><button class="btn main" id="copy" type="button" aria-live="polite">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/sandeepkumawat-automation/">Message on LinkedIn</a></div>
+<small>Sandeep Kumawat, India</small></div></footer>
+<script>{
+const cols=['#ff7a1a','#ffffff','#ffd34d','#10223a'],X=[80,240,400,560];
+const up=['Python','Ansible','pyATS','REST APIs'],dn=['VLANs','Interfaces','OSPF','BGP'];
+const px=i=>72+i*42,P=[1,4,7,10];
+const tag=(x,y,t)=>`<rect x="${x-72}" y="${y+6}" width="144" height="54" rx="6" fill="#10223a" opacity=".22"/><rect x="${x-72}" y="${y}" width="144" height="54" rx="6" fill="var(--tag)"/><text x="${x}" y="${y+36}">${t}</text>`;
+const cable=(d,c)=>`<path d="${d}" fill="none" stroke="#10223a" stroke-opacity=".2" stroke-width="12" transform="translate(5 6)"/><path d="${d}" fill="none" stroke="${c}" stroke-width="11"/><path d="${d}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2.5" transform="translate(-2.5 0)"/>`;
+const plug=(x,y,c)=>`<rect x="${x-11}" y="${y}" width="22" height="26" rx="3" fill="${c}" stroke="#0a1626" stroke-width="2"/>`;
+let s=`<defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#3b5470"/><stop offset="1" stop-color="#22374f"/></linearGradient></defs>
+<path d="M30 352h592l-14 22H44z" fill="#10223a" opacity=".25"/><path d="M52 182h536l32 30H20z" fill="#6d87a3"/><rect x="20" y="212" width="600" height="142" rx="5" fill="url(#f)"/><path d="M22 213.5h596" stroke="#a9c0d6" stroke-width="3"/>`;
+for(let i=0;i<12;i++)for(const y of[236,294])s+=`<rect x="${px(i)-15}" y="${y}" width="30" height="34" rx="3" fill="#0a1626"/><path d="M${px(i)-8} ${y+30}h16" stroke="#d9b45a" stroke-width="3"/>`;
+for(const y of[238,256,274])s+=`<circle cx="590" cy="${y}" r="5" fill="${y<274?'#8fe0ff':'#ff7a1a'}"/>`;
+X.forEach((x,i)=>{const p=px(P[i]),q=px(P[i]),c=cols[i]=='#10223a'?'#b9dcf2':cols[i];
+s+=plug(p,238,c)+cable(`M${x} 62C${x} 150 ${p} 130 ${p} 242`,c)+plug(q,298,c)+cable(`M${q} 320C${q} 420 ${x} 390 ${x} 474`,c)});
+X.forEach((x,i)=>s+=tag(x,10,up[i])+tag(x,470,dn[i]));
+document.getElementById('net').innerHTML=s;
+const J=[['Automation Engineer','Octa Networks, Mumbai','Feb 2025 – present',49,72,'now'],['Master of Computer Applications','Parul Institute of Engineering and Technology','Jul 2024 – Apr 2026',42,64,''],['Web Developer','Octa Networks, Mumbai','Jan 2024 – Jan 2025',36,49,'work'],['Junior Software Developer','Tickle Right Education, Mumbai','May – Oct 2023',28,34,'work'],['BSc, Information Technology','University of Mumbai','Jan 2021 – Sep 2023',0,33,'']];
+document.getElementById('time').innerHTML=`<div class="row axis"><div></div><div class="years">${[2021,2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div></div>`+J.map(([t,o,d,a,b,c])=>`<div class="row"><div><h3>${t}</h3><p>${o}</p><p>${d}</p></div><div class="bar" aria-hidden="true"><i class="${c}" style="left:${a/.72}%;width:${(b-a)/.72}%"></i></div></div>`).join('');
+const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('sandeep98212003@gmail.com');b.textContent='Email address copied'}catch{b.textContent='Select the address above to copy'}});
+}</script></body></html>
